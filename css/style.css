@@ -801,3 +801,100 @@ img { max-width: 100%; display: block; }
 .pricing-card--pro .pricing-card__note { color: var(--text-secondary); }
 .pricing-card--pro .pricing-card__line { background: var(--border); }
 .pricing-card--pro .check { stroke: var(--success); }
+/* ========== 25. ТЕКСТОВАЯ ССЫЛКА ========== */
+.text-link {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: color .15s ease-out;
+}
+.text-link:hover { color: var(--accent); }
+
+/* ========== 26. КЕЙСЫ: СТРОКА ЗАГОЛОВКА ========== */
+.cases__head {
+  display: flex;
+  align-items: flex-end;                    /* ссылка по нижнему краю заголовка */
+  justify-content: space-between;
+  margin-bottom: 56px;
+}
+.cases__head .section__head {
+  margin-bottom: 0;                         /* отступ теперь у строки, а не у блока */
+}
+.cases__head .text-link {
+  padding-bottom: 8px;                      /* выровнять по базовой линии H2 */
+}
+
+/* ========== 27. КЕЙСЫ: РЯД КАРТОЧЕК ========== */
+.cases {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);    /* 3 × 384 */
+  gap: 24px;
+}
+
+.case-card {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  padding-bottom: 16px;                     /* 400 − 16 − 20 = 364 → Y ссылки */
+}
+
+/* Превью 384 × 216 */
+.case-card__media {
+  position: relative;
+  height: 216px;
+  flex-shrink: 0;
+  background: var(--bg-surface2);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.case-card__media img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60%;                 /* правые 60% превью: центр области на 70% */
+  height: 100%;
+  padding: 40px 0;            /* сверху и снизу по 40px, по бокам 0 */
+  object-fit: contain;
+}
+
+/* Бейдж на превью: 16 × 16 вместо 32 × 24 как в играх */
+.case-card .game-badge {
+  left: 16px;
+  top: 16px;
+}
+
+/* Название */
+.case-card .h3-small {
+  margin-top: 24px;                         /* 216 + 24 = 240 → Y названия */
+  margin-bottom: 20px;                      /* 240 + 30 + 20 = 290 → Y метрик */
+}
+
+/* Две метрики */
+.case-card__metrics {
+  display: grid;
+  grid-template-columns: 180px 180px;
+  gap: 12px;                                /* X второй метрики = 192 */
+}
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.metric__value {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  white-space: nowrap;
+}
+.metric__label {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-secondary);
+}
+
+/* Ссылка внизу карточки */
+.case-card .text-link {
+  margin-top: auto;
+}
