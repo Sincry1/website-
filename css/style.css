@@ -592,3 +592,64 @@ img { max-width: 100%; display: block; }
 .service-card__text {
   color: var(--text-secondary);
 }
+/* ========== 18. МОДИФИКАТОР ШИРОКОГО ЗАГОЛОВКА ========== */
+.section__head--wide {
+  max-width: 1000px;
+}
+
+/* ========== 19. КАК ЭТО РАБОТАЕТ ========== */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);    /* 4 × 282 */
+  gap: 24px;
+}
+
+.step-card {
+  display: flex;
+  flex-direction: column;
+  height: 290px;
+  padding: 24px 24px 28px;
+  background: var(--bg-surface1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color .15s ease-out, background .15s ease-out;
+}
+
+.step-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-surface2);
+}
+
+/* Большой номер */
+.step-card__num {
+  margin-bottom: 16px;                      /* 24 + 56 + 16 = 96 → Y заголовка */
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 56px;
+  color: var(--border);                     /* приглушённый у шагов 02–04 */
+  transition: color .15s ease-out;
+}
+.step-card__num--accent { color: var(--accent); }
+.step-card:hover .step-card__num { color: var(--accent); }
+
+.step-card .h3-small {
+  margin-bottom: 16px;                      /* 96 + 30 + 16 = 142 → Y описания */
+}
+
+.step-card__text {
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--text-secondary);
+}
+
+/* Срок внизу карточки */
+.step-card__tag {
+  align-self: flex-start;                   /* тег по ширине текста */
+  margin-top: auto;                         /* прижимает к низу */
+}
+
+/* Кнопка под рядом */
+.process__action {
+  margin-top: 48px;
+}
