@@ -135,7 +135,81 @@
     </div>
   </div>
 </section>
-    <section id="games"></section>
+    <section id="games" class="section">
+  <div class="container">
+
+    <!-- Заголовок секции -->
+    <div class="section__head">
+      <span class="section__eyebrow">01 / Игры</span>
+      <h2 class="h2">Две флагманские игры. Любой формат.</h2>
+      <p class="section__lead">
+        Мы специализируемся на League of Legends и Valorant, поэтому знаем,
+        как устроены их турниры изнутри.
+      </p>
+    </div>
+
+    <!-- Ряд карточек -->
+    <div class="games">
+
+      <!-- League of Legends -->
+      <article class="game-card" style="--game: var(--game-lol)">
+        <div class="game-card__media">
+          <img src="img/lol-logo.png" alt="Логотип League of Legends">
+          <span class="game-badge">League of Legends</span>
+        </div>
+        <div class="game-card__body">
+          <h3 class="h3">League of Legends</h3>
+          <p class="game-card__text">
+            Командные турниры 5×5 с драфтом, проверкой составов и судьями,
+            которые разбираются в игре. От открытых квалификаций до закрытых финалов.
+          </p>
+          <div class="tags">
+            <span class="tag">Single Elimination</span>
+            <span class="tag">Swiss</span>
+            <span class="tag">Группы + плей-офф</span>
+          </div>
+          <a href="#" class="game-card__link">Решения для LoL →</a>
+        </div>
+      </article>
+
+      <!-- Valorant -->
+      <article class="game-card" style="--game: var(--game-valorant)">
+        <div class="game-card__media">
+          <img src="img/valorant-logo.png" alt="Логотип Valorant">
+          <span class="game-badge">Valorant</span>
+        </div>
+        <div class="game-card__body">
+          <h3 class="h3">Valorant</h3>
+          <p class="game-card__text">
+            Турниры 5×5 с банами карт, сериями BO1/BO3/BO5 и жёстким контролем
+            результатов. Готовы к онлайн и офлайн.
+          </p>
+          <div class="tags">
+            <span class="tag">Double Elimination</span>
+            <span class="tag">BO3</span>
+            <span class="tag">BO5</span>
+          </div>
+          <a href="#" class="game-card__link">Решения для Valorant →</a>
+        </div>
+      </article>
+
+      <!-- Другие игры -->
+      <article class="game-card game-card--other" style="--game: var(--text-secondary)">
+        <h3 class="h3-small">Другие игры</h3>
+        <p class="game-card__text game-card__text--small">
+          CS2, Dota 2 и другие. Подберём формат под игру.
+        </p>
+        <ul class="game-list">
+          <li>CS2</li>
+          <li>Dota 2</li>
+          <li>+ ещё</li>
+        </ul>
+        <a href="#final-cta" class="game-card__link">Обсудить игру →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
     <section id="services"></section>
     <section id="process"></section>
     <section id="packages"></section>

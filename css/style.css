@@ -350,3 +350,169 @@ img { max-width: 100%; display: block; }
   font-size: 48px;
   line-height: 56px;
 }
+/* ========== 11. ОБЩИЕ КЛАССЫ СЕКЦИЙ ========== */
+.section {
+  padding: 120px 0;
+}
+
+.section__head {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 56px;       /* gap между заголовком и содержимым */
+}
+
+.section__eyebrow {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.section__lead {
+  max-width: 560px;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--text-secondary);
+}
+
+/* ========== 12. ЗАГОЛОВКИ ========== */
+.h2 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 52px;
+  text-transform: uppercase;
+}
+
+.h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 34px;
+}
+
+.h3-small {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 30px;
+}
+
+/* ========== 13. ТЕГИ ========== */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* ========== 14. ИГРЫ: РЯД КАРТОЧЕК ========== */
+.games {
+  display: grid;
+  grid-template-columns: 1fr 1fr 180px;   /* 486 + 486 + 180 */
+  gap: 24px;
+}
+
+.game-card {
+  display: flex;
+  flex-direction: column;
+  height: 440px;
+  background: var(--bg-surface1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color .15s ease-out;
+}
+.game-card:hover { border-color: var(--game); }
+
+/* Верхняя часть с логотипом */
+.game-card__media {
+  position: relative;
+  height: 200px;
+  flex-shrink: 0;
+  background: var(--bg-surface2);
+}
+.game-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 40px;
+}
+
+/* Бейдж игры */
+.game-badge {
+  position: absolute;
+  left: 32px;
+  top: 24px;
+  padding: 6px 10px;
+  background: var(--bg-ink);
+  border: 1px solid var(--game);
+  border-radius: var(--radius);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--game);
+}
+
+/* Нижняя часть с текстом */
+.game-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 32px 28px;
+}
+.game-card__body .h3 { margin-bottom: 8px; }
+
+.game-card__text {
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.game-card__link {
+  margin-top: auto;           /* прижимает ссылку к низу карточки */
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: color .15s ease-out;
+}
+.game-card__link:hover { color: var(--accent); }
+
+/* ========== 15. КАРТОЧКА «ДРУГИЕ ИГРЫ» ========== */
+.game-card--other {
+  padding: 32px 24px 28px;
+}
+
+.game-card__text--small {
+  margin: 20px 0 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.game-list {
+  list-style: none;
+  margin-top: 24px;
+}
+.game-list li {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  border-top: 1px solid var(--border);
+  font-size: 15px;
+  font-weight: 500;
+}
