@@ -35,7 +35,107 @@
   </header>
 
   <main>
-    <section id="hero" class="hero"></section>
+<section id="hero" class="hero">
+  <div class="hero__inner">
+
+    <!-- ЛЕВАЯ КОЛОНКА -->
+    <div class="hero__left">
+      <div class="eyebrow">
+        <span class="eyebrow__dot"></span>
+        <span class="eyebrow__text">Турниры под ключ · League of Legends · Valorant</span>
+      </div>
+
+      <h1 class="hero__title">
+        Турнир уровня <span class="hero__accent">лиги</span>. Под ваш бренд.
+      </h1>
+
+      <p class="hero__lead">
+        TURNIR берёт на себя регламент, судейство, платформу и трансляцию.
+        Вы получаете готовый турнир за 14 дней, а ваша аудитория получает шоу,
+        о котором будут говорить.
+      </p>
+
+      <div class="hero__cta">
+        <div class="hero__buttons">
+          <a href="#final-cta" class="btn btn--primary btn--l">Собрать турнир</a>
+          <a href="#cases" class="btn btn--secondary btn--l">Смотреть кейсы</a>
+        </div>
+        <p class="microtext">Расчёт стоимости бесплатно. Ответим в течение рабочего дня.</p>
+      </div>
+    </div>
+
+    <!-- ПРАВАЯ ЧАСТЬ -->
+    <div class="hero__visual">
+
+      <!-- Карточка плей-офф -->
+      <div class="playoff">
+        <span class="caption playoff__label">Плей-офф</span>
+        <span class="mono-s playoff__meta">Valorant · BO3</span>
+
+        <!-- 1/4 финала -->
+        <div class="match" style="--x:24px;--y:64px">
+          <div class="match__row match__row--win"><span>NRG</span><span class="match__score">2</span></div>
+          <div class="match__row"><span>T1</span><span class="match__score">1</span></div>
+        </div>
+        <div class="match" style="--x:24px;--y:136px">
+          <div class="match__row"><span>LOUD</span><span class="match__score">0</span></div>
+          <div class="match__row match__row--win"><span>PRX</span><span class="match__score">2</span></div>
+        </div>
+        <div class="match" style="--x:24px;--y:208px">
+          <div class="match__row match__row--win"><span>G2</span><span class="match__score">2</span></div>
+          <div class="match__row"><span>100T</span><span class="match__score">0</span></div>
+        </div>
+        <div class="match" style="--x:24px;--y:280px">
+          <div class="match__row"><span>VIT</span><span class="match__score">1</span></div>
+          <div class="match__row match__row--win"><span</span><span class="match__score">G2</span></div>
+        </div>
+
+        <!-- 1/2 финала -->
+        <div class="match" style="--x:218px;--y:100px">
+          <div class="match__row match__row--win"><span>NRG</span><span class="match__score">2</span></div>
+          <div class="match__row"><span>LOUD</span><span class="match__score">0</span></div>
+        </div>
+        <div class="match" style="--x:218px;--y:244px">
+          <div class="match__row"><span>G2</span><span class="match__score">1</span></div>
+          <div class="match__row match__row--win"><span>VIT</span><span class="match__score">2</span></div>
+        </div>
+
+        <!-- Финал -->
+        <div class="match match--final" style="--x:412px;--y:172px">
+          <div class="match__row match__row--win"><span>LOUD</span><span class="match__score">2</span></div>
+          <div class="match__row"><span>VIT</span><span class="match__score">1</span></div>
+        </div>
+
+        <!-- Соединительные линии: 1/4 → 1/2 (верхняя пара) -->
+        <i class="line" style="--x:176px;--y:92px"></i>
+        <i class="line" style="--x:176px;--y:164px"></i>
+        <i class="line" style="--x:197px;--y:92px;--w:1px;--h:73px"></i>
+        <i class="line" style="--x:197px;--y:128px"></i>
+
+        <!-- Нижняя пара -->
+        <i class="line" style="--x:176px;--y:236px"></i>
+        <i class="line" style="--x:176px;--y:308px"></i>
+        <i class="line" style="--x:197px;--y:236px;--w:1px;--h:73px"></i>
+        <i class="line" style="--x:197px;--y:272px"></i>
+
+        <!-- 1/2 → финал -->
+        <i class="line" style="--x:370px;--y:128px"></i>
+        <i class="line" style="--x:370px;--y:272px"></i>
+        <i class="line" style="--x:391px;--y:128px;--w:1px;--h:145px"></i>
+        <i class="line" style="--x:391px;--y:200px"></i>
+      </div>
+
+      <!-- Карточка финала (Lower Third) -->
+      <div class="final">
+        <span class="caption final__caption">Гранд-финал · Valorant · BO5</span>
+        <p class="final__title">TURNIR Open · Сезон 1</p>
+        <p class="mono-s final__prize">Призовой фонд · $5 500</p>
+        <span class="final__score">2 : 1</span>
+      </div>
+
+    </div>
+  </div>
+</section>
     <section id="games"></section>
     <section id="services"></section>
     <section id="process"></section>

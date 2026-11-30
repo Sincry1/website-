@@ -118,3 +118,230 @@ img { max-width: 100%; display: block; }
   transition: color .15s ease-out;
 }
 .nav__link:hover { color: var(--text-primary); }
+/* ========== 6. ОБЩИЕ ТЕКСТОВЫЕ КЛАССЫ ========== */
+.caption {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.mono-s {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-secondary);
+}
+
+.microtext {
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--text-secondary);
+}
+
+/* ========== 7. EYEBROW ========== */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.eyebrow__dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+.eyebrow__text {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+/* ========== 8. HERO: ФОН ========== */
+.hero {
+  position: relative;
+  min-height: 763px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;            /* Clip content */
+  background: var(--bg-ink);
+}
+
+/* Сетка линий: вертикальные каждые 240px, горизонтальные каждые 160px */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, transparent 159px, var(--border) 159px);
+  background-size: 240px 100%, 100% 160px;
+  background-position: 239px 0, 0 0;
+  opacity: 0.4;
+}
+
+/* Затемнение по краям: центр прозрачный, края тёмные */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(11, 13, 18, 0) 0%, rgba(11, 13, 18, 1) 100%);
+  pointer-events: none;
+}
+
+/* ========== 9. HERO: СОДЕРЖИМОЕ ========== */
+.hero__inner {
+  position: relative;
+  z-index: 1;                  /* выше фона и затемнения */
+  width: min(1200px, 100% - 48px);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero__left {
+  width: 588px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.hero__title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 72px;
+  line-height: 76px;
+  text-transform: uppercase;
+}
+.hero__accent { color: var(--accent); }
+
+.hero__lead {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--text-secondary);
+}
+
+.hero__cta { display: flex; flex-direction: column; gap: 16px; }
+.hero__buttons { display: flex; gap: 16px; }
+
+/* ========== 10. HERO: ПРАВАЯ ЧАСТЬ ========== */
+.hero__visual {
+  position: relative;
+  width: 588px;
+  height: 460px;               /* 372 карточка + 88 выступ финала */
+  flex-shrink: 0;
+}
+
+.playoff {
+  position: absolute;
+  top: 0; left: 0;
+  width: 588px;
+  height: 372px;
+  background: var(--bg-surface1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.playoff__label { position: absolute; left: 24px; top: 20px; }
+.playoff__meta  { position: absolute; right: 24px; top: 20px; }
+
+/* Матч-бокс */
+.match {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 152px;
+  height: 56px;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.match__row {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--text-secondary);
+}
+.match__row + .match__row { border-top: 1px solid var(--border); }
+.match__row--win { color: var(--text-primary); }
+.match__score {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 14px;
+}
+.match--final { border-color: var(--accent); }
+
+/* Линия-коннектор */
+.line {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w, 21px);
+  height: var(--h, 1px);
+  background: var(--border);
+}
+
+/* Карточка финала поверх плей-офф */
+.final {
+  position: absolute;
+  left: 40px;
+  top: 336px;
+  width: 520px;
+  height: 124px;
+  background: var(--bg-surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  z-index: 2;
+}
+.final::before {               /* красная полоса слева */
+  content: "";
+  position: absolute;
+  left: 0; top: 0;
+  width: 4px; height: 100%;
+  background: var(--accent);
+}
+.final__caption { position: absolute; left: 28px; top: 20px; }
+.final__title {
+  position: absolute;
+  left: 28px; top: 44px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 34px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.final__prize {
+  position: absolute;
+  left: 28px; top: 90px;
+  color: var(--text-primary);
+}
+.final__score {
+  position: absolute;
+  right: 24px; top: 34px;
+  width: 120px;
+  text-align: right;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 56px;
+}
