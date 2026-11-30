@@ -1408,3 +1408,222 @@ img { max-width: 100%; display: block; }
 }
 .photo--big   { width: 792px; height: 456px; }
 .photo--small { width: 384px; height: 216px; }
+/* ========== 39. БАЗА МОБИЛЬНОГО МЕНЮ (на десктопе скрыто) ========== */
+.burger { display: none; }
+.nav__cta { display: none; }
+
+/* ========== 40. МОБИЛЬНАЯ ВЕРСИЯ (экраны до 767 px) ========== */
+@media (max-width: 767px) {
+
+  /* ---------- Общие правила ---------- */
+  .container,
+  .header__inner,
+  .hero__inner { width: calc(100% - 40px); }      /* поля по 20px */
+
+  .section { padding: 64px 0; }
+  .section__head { margin-bottom: 40px; }
+
+  .h2, .h2-small { font-size: 28px; line-height: 32px; }
+  .hero__title { font-size: 40px; line-height: 44px; }
+
+  /* ---------- Шапка и бургер ---------- */
+  .header__cta { display: none; }
+
+  .burger {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  .burger span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: var(--text-primary);
+    transition: transform .2s ease-out, opacity .2s ease-out;
+  }
+  .header--open .burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .header--open .burger span:nth-child(2) { opacity: 0; }
+  .header--open .burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* Меню: выпадающая панель под шапкой */
+  .nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 20px 24px;
+    background: var(--bg-ink);
+    border-bottom: 1px solid var(--border);
+  }
+  .header--open .nav { display: flex; }
+  .nav__link {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .nav__cta {
+    display: flex;
+    width: 100%;
+    margin-top: 24px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    display: block;
+    min-height: 0;
+    padding: 48px 0 64px;
+  }
+  .hero__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+  }
+  .hero__left { width: 100%; }
+
+  .eyebrow { align-items: flex-start; }             /* длинный текст переносится */
+  .eyebrow__dot { margin-top: 6px; }
+
+  .hero__cta { width: 100%; }
+  .hero__buttons { flex-direction: column; }
+  .hero__buttons .btn { width: 100%; }
+
+  /* Сетка плей-офф уменьшается целиком: 588 px → 350 px */
+  .hero__visual { zoom: 0.595; }
+
+  /* ---------- Игры ---------- */
+  .games { grid-template-columns: 1fr; }
+  .game-card { height: auto; }
+  .game-badge { left: 24px; }
+  .game-card__body { padding: 24px; }
+  .game-card__link { margin-top: 24px; }
+  .game-card--other { padding: 24px; }
+
+  /* ---------- Услуги ---------- */
+  .services { grid-template-columns: 1fr; }
+  .service-card { height: auto; padding: 24px; }
+  .service-card__num { top: 24px; right: 24px; }
+
+  /* ---------- Как это работает ---------- */
+  .steps { grid-template-columns: 1fr; }
+  .step-card { height: auto; }
+  .step-card__tag { margin-top: 20px; }
+  .process__action { margin-top: 32px; }
+  .process__action .btn { width: 100%; }
+
+  /* ---------- Пакеты ---------- */
+  .pricing { grid-template-columns: 1fr; }
+  .pricing-card { height: auto; padding: 24px; }
+  .pricing-card__desc { min-height: 0; margin-bottom: 24px; }
+  .pricing-card .btn { margin-top: 32px; }
+
+  /* ---------- Кейсы ---------- */
+  .cases__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .cases__head .text-link { padding-bottom: 0; }
+  .cases { grid-template-columns: 1fr; gap: 40px; }
+  .case-card { height: auto; padding-bottom: 0; }
+  .case-card__media img { width: 55%; }
+  .case-card__metrics { grid-template-columns: 1fr 1fr; }
+  .case-card .text-link { margin-top: 20px; }
+
+  /* ---------- FAQ ---------- */
+  .faq {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+  }
+  .faq__left,
+  .faq__list { width: 100%; }
+  .faq__left .btn { width: 100%; }
+  .faq-item__answer { max-width: none; }
+
+  /* ---------- Финальный CTA ---------- */
+  .cta {
+    flex-direction: column;
+    gap: 40px;
+    padding: 24px;
+  }
+  .cta__left,
+  .cta-form {
+    flex: none;                                      /* сбросить «ширину 480 / 512» */
+    width: 100%;
+  }
+  .cta__tg .btn { width: 100%; }
+  .game-select { grid-template-columns: 1fr; }       /* три варианта друг под другом */
+
+  /* ---------- Окна ---------- */
+  .modal__box { padding: 24px; }
+
+  /* ---------- Footer ---------- */
+  .footer { padding: 48px 0 32px; }
+  .footer__inner { gap: 40px; }
+  .footer__top {
+    flex-wrap: wrap;
+    gap: 32px 16px;
+  }
+  .footer__brand { flex: 0 0 100%; }
+  .footer__col { flex: 0 0 calc(50% - 8px); }        /* 2 колонки в ряд */
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .footer__legal { flex-wrap: wrap; gap: 8px 24px; }
+
+  /* ---------- Страницы кейсов ---------- */
+  .case-hero {
+    min-height: 0;
+    padding: 48px 0 64px;
+  }
+  .case-hero__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+  }
+  .case-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
+    width: 100%;
+  }
+  .case-hero__logo {
+    width: 160px;
+    height: 160px;
+    margin-right: 0;
+  }
+
+  .gallery,
+  .gallery__row,
+  .gallery__col { gap: 16px; }
+  .gallery__row { flex-direction: column; }
+  .photo {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  .photo--big   { width: 100%; height: auto; aspect-ratio: 792 / 456; }
+  .photo--small { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .photo img {
+    position: absolute;
+    inset: 0;
+  }
+}
+
+/* ========== 41. ЕЩЁ УЖЕ: экраны до 379 px (360 и т.п.) ========== */
+@media (max-width: 379px) {
+  .hero__visual { zoom: 0.54; }
+}

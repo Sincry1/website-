@@ -16,21 +16,26 @@
 
   <!-- ===== HEADER (без кнопки) ===== -->
   <header class="header">
-    <div class="header__inner">
-      <a href="index.html" class="logo">
-        <span class="logo__square"></span>
-        <span class="logo__text">TURNIR</span>
-      </a>
-      <nav class="nav">
-        <a href="index.html#games" class="nav__link">Игры</a>
-        <a href="index.html#services" class="nav__link">Услуги</a>
-        <a href="index.html#process" class="nav__link">Как это работает</a>
-        <a href="index.html#packages" class="nav__link">Пакеты</a>
-        <a href="index.html#cases" class="nav__link">Кейсы</a>
-        <a href="index.html#faq" class="nav__link">FAQ</a>
-      </nav>
-    </div>
-  </header>
+  <div class="header__inner">
+    <a href="index.html" class="logo">
+      <span class="logo__square"></span>
+      <span class="logo__text">TURNIR</span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Основное меню">
+      <a href="index.html#games" class="nav__link">Игры</a>
+      <a href="index.html#services" class="nav__link">Услуги</a>
+      <a href="index.html#process" class="nav__link">Как это работает</a>
+      <a href="index.html#packages" class="nav__link">Пакеты</a>
+      <a href="index.html#cases" class="nav__link">Кейсы</a>
+      <a href="index.html#faq" class="nav__link">FAQ</a>
+    </nav>
+
+    <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
 
   <main>
 
@@ -227,6 +232,6 @@
 
     </div>
   </footer>
-
+  <script src="js/menu.js"></script>
 </body>
 </html>

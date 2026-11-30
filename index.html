@@ -15,24 +15,29 @@
 <body>
 
   <header class="header">
-    <div class="header__inner">
-      <a href="#hero" class="logo">
-        <span class="logo__square"></span>
-        <span class="logo__text">TURNIR</span>
-      </a>
+  <div class="header__inner">
+    <a href="#hero" class="logo">
+      <span class="logo__square"></span>
+      <span class="logo__text">TURNIR</span>
+    </a>
 
-      <nav class="nav">
-        <a href="#games" class="nav__link">Игры</a>
-        <a href="#services" class="nav__link">Услуги</a>
-        <a href="#process" class="nav__link">Как это работает</a>
-        <a href="#packages" class="nav__link">Пакеты</a>
-        <a href="#cases" class="nav__link">Кейсы</a>
-        <a href="#faq" class="nav__link">FAQ</a>
-      </nav>
+    <nav class="nav" id="site-nav" aria-label="Основное меню">
+      <a href="#games" class="nav__link">Игры</a>
+      <a href="#services" class="nav__link">Услуги</a>
+      <a href="#process" class="nav__link">Как это работает</a>
+      <a href="#packages" class="nav__link">Пакеты</a>
+      <a href="#cases" class="nav__link">Кейсы</a>
+      <a href="#faq" class="nav__link">FAQ</a>
+      <a href="#final-cta" class="btn btn--primary btn--l nav__cta">Собрать турнир</a>
+    </nav>
 
-      <a href="#final-cta" class="btn btn--primary btn--m">Собрать турнир</a>
-    </div>
-  </header>
+    <a href="#final-cta" class="btn btn--primary btn--m header__cta">Собрать турнир</a>
+
+    <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
 
   <main>
 <section id="hero" class="hero">
@@ -756,5 +761,6 @@
   </div>
 </dialog>
   <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
 </body>
 </html>
