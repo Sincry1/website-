@@ -898,3 +898,89 @@ img { max-width: 100%; display: block; }
 .case-card .text-link {
   margin-top: auto;
 }
+/* ========== 28. ЗАГОЛОВОК H2 SMALL ========== */
+.h2-small {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 44px;
+  text-transform: uppercase;
+}
+
+/* ========== 29. FAQ: РАСКЛАДКА ========== */
+.faq {
+  display: flex;
+  align-items: flex-start;                  /* выравнивание колонок по верху */
+  justify-content: space-between;
+}
+
+.faq__left {
+  width: 384px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.faq__lead {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text-secondary);
+}
+
+.faq__list {
+  width: 690px;
+}
+
+/* ========== 30. ЭЛЕМЕНТ АККОРДЕОНА ========== */
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+
+/* Строка-вопрос */
+.faq-item__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;                          /* 24 + 28 + 24 = 76 */
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  list-style: none;                         /* убрать стандартную стрелку */
+  cursor: pointer;
+}
+.faq-item__question::-webkit-details-marker { display: none; }  /* Safari */
+
+.faq-item__question:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Иконка */
+.faq-item__icon { flex-shrink: 0; }
+.faq-item__vertical { transition: opacity .25s ease-out; }
+.faq-item[open] .faq-item__vertical { opacity: 0; }   /* плюс → минус */
+
+/* Когда открыт: ответ отстоит от вопроса на 12px, а не на 24 */
+.faq-item[open] .faq-item__question { padding-bottom: 12px; }
+
+/* Ответ */
+.faq-item__answer {
+  max-width: 620px;
+  padding-bottom: 24px;
+  color: var(--text-secondary);
+}
+
+/* Плавное раскрытие за 250 мс (в браузерах, которые это умеют) */
+.faq-item {
+  interpolate-size: allow-keywords;
+}
+.faq-item::details-content {
+  height: 0;
+  overflow: clip;
+  transition: height .25s ease-out, content-visibility .25s ease-out allow-discrete;
+}
+.faq-item[open]::details-content {
+  height: auto;
+}
