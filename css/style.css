@@ -653,3 +653,151 @@ img { max-width: 100%; display: block; }
 .process__action {
   margin-top: 48px;
 }
+/* ========== 20. СВЕТЛАЯ СЕКЦИЯ ========== */
+.section--light {
+  background: var(--light-bg);
+}
+.section--light .section__eyebrow { color: var(--accent-pressed); }
+.section--light .h2 { color: var(--bg-ink); }
+
+/* ========== 21. КНОПКА С ТЁМНОЙ РАМКОЙ ========== */
+.btn--outline-dark {
+  background: transparent;
+  border-color: var(--bg-ink);
+  color: var(--bg-ink);
+}
+.btn--outline-dark:hover {
+  background: var(--bg-ink);
+  color: var(--text-primary);
+}
+.btn--outline-dark:active {
+  background: var(--accent-pressed);
+  border-color: var(--accent-pressed);
+}
+
+/* ========== 22. ПАКЕТЫ: РЯД ========== */
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   /* 3 × 384 */
+  gap: 24px;
+}
+
+/* ========== 23. КАРТОЧКА ПАКЕТА (светлая по умолчанию) ========== */
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  height: 520px;
+  padding: 32px 32px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--light-border);
+  border-radius: var(--radius);
+  color: var(--bg-ink);
+  transition: border-color .15s ease-out;
+}
+.pricing-card:hover { border-color: var(--bg-ink); }
+
+/* Строка «название + бейдж» */
+.pricing-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 34px;
+  margin-bottom: 10px;                      /* 32 + 34 + 10 = 76 → Y описания */
+}
+
+.pricing-badge {
+  padding: 4px 10px;
+  background: var(--accent);
+  border-radius: var(--radius);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* Описание */
+.pricing-card__desc {
+  min-height: 40px;                         /* место под 2 строки, чтобы цены стояли ровно */
+  margin-bottom: 32px;                      /* 76 + 40 + 32 = 148 → Y цены */
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--light-text-secondary);
+}
+
+/* Цена */
+.pricing-card__price {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 48px;
+  white-space: nowrap;
+}
+.pricing-card__price--small {
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.pricing-card__note {
+  margin-top: 4px;                          /* 148 + 48 + 4 = 200 → Y подписи */
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--light-text-secondary);
+}
+
+/* Разделитель */
+.pricing-card__line {
+  height: 1px;
+  margin: 24px 0;                           /* 200 + 20 + 24 = 244 → Y линии */
+  border: 0;
+  background: var(--light-border);
+}
+
+/* Список возможностей */
+.pricing-card__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pricing-card__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.check {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-top: 4px;                          /* центр иконки по первой строке текста */
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Кнопка прижата к низу, на всю ширину */
+.pricing-card .btn {
+  margin-top: auto;
+  width: 100%;
+}
+
+/* ========== 24. ТЁМНАЯ КАРТОЧКА PRO ========== */
+.pricing-card--pro {
+  background: var(--bg-ink);
+  border-color: var(--bg-ink);
+  color: var(--text-primary);
+}
+.pricing-card--pro:hover { border-color: var(--accent); }
+.pricing-card--pro .pricing-card__desc,
+.pricing-card--pro .pricing-card__note { color: var(--text-secondary); }
+.pricing-card--pro .pricing-card__line { background: var(--border); }
+.pricing-card--pro .check { stroke: var(--success); }
