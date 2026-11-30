@@ -117,7 +117,11 @@ img { max-width: 100%; display: block; }
   color: var(--text-secondary);
   transition: color .15s ease-out;
 }
-.nav__link:hover { color: var(--text-primary); }
+.nav__link:hover,
+.nav__link:focus-visible,
+.nav__link--active {
+  color: var(--accent);
+}
 /* ========== 6. ОБЩИЕ ТЕКСТОВЫЕ КЛАССЫ ========== */
 .caption {
   font-size: 13px;
@@ -337,8 +341,9 @@ img { max-width: 100%; display: block; }
 }
 .final__score {
   position: absolute;
-  right: 24px; top: 34px;
-  width: 120px;
+  right: 24px;
+  top: 34px;
+  white-space: nowrap;      /* запрет переноса строки */
   text-align: right;
   font-family: var(--font-mono);
   font-weight: 500;
