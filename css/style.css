@@ -1,0 +1,120 @@
+/*1. ПЕРЕМЕННЫЕ*/
+:root {
+  --bg-ink: #0B0D12;
+  --bg-surface1: #12151C;
+  --bg-surface2: #1A1F2A;
+  --border: #2A3140;
+
+  --text-primary: #F2F4F8;
+  --text-secondary: #9AA3B5;
+
+  --accent: #E23B4E;
+  --accent-hover: #FF5566;
+  --accent-pressed: #B82A3A;
+
+  --light-bg: #EEF0F4;
+  --light-border: #D5D9E2;
+  --light-text-secondary: #5A6478;
+
+  --success: #3DDC97;
+  --error: #FF6B6B;
+
+  --game-lol: #C9A45C;
+  --game-valorant: #FF4655;
+  --game-cs2: #DE9B35;
+
+  --font-heading: "Oswald", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --radius: 4px;
+  --container: 1200px;
+}
+
+/*2. СБРОС */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+section { scroll-margin-top: 72px; }
+
+body {
+  background: var(--bg-ink);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+  padding-top: 72px; /* место под фиксированную шапку */
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* ========== 3. КОНТЕЙНЕР ========== */
+.container {
+  width: min(1200px, 100% - 48px);
+  margin-inline: auto;
+}
+
+/* ========== 4. КНОПКИ ========== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-body);
+  font-weight: 600;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background .15s ease-out, border-color .15s ease-out, color .15s ease-out;
+}
+.btn--primary { background: var(--accent); color: #fff; }
+.btn--primary:hover { background: var(--accent-hover); }
+.btn--primary:active { background: var(--accent-pressed); }
+
+.btn--secondary { border-color: var(--border); color: var(--text-primary); background: transparent; }
+.btn--secondary:hover { border-color: var(--text-primary); }
+.btn--secondary:active { border-color: var(--text-secondary); }
+
+.btn--m { height: 40px; padding: 0 20px; font-size: 14px; line-height: 20px; }
+.btn--l { height: 56px; padding: 0 32px; font-size: 16px; line-height: 24px; }
+
+/* ========== 5. HEADER ========== */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 72px;
+  background: var(--bg-ink);
+  border-bottom: 1px solid var(--border);
+  z-index: 10;
+}
+.header__inner {
+  height: 100%;
+  width: min(1200px, 100% - 48px);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo__square { width: 10px; height: 10px; background: var(--accent); }
+.logo__text {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.nav { display: flex; gap: 32px; }
+.nav__link {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color .15s ease-out;
+}
+.nav__link:hover { color: var(--text-primary); }
