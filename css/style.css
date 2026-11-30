@@ -516,3 +516,79 @@ img { max-width: 100%; display: block; }
   font-size: 15px;
   font-weight: 500;
 }
+/* ========== 16. МОДИФИКАТОР ФОНА СЕКЦИИ ========== */
+.section--surface {
+  background: var(--bg-surface1);
+}
+
+/* ========== 17. УСЛУГИ ========== */
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   /* 3 × 384 */
+  gap: 24px;
+}
+
+.service-card {
+  position: relative;
+  height: 240px;
+  padding: 32px;
+  background: var(--bg-ink);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color .15s ease-out, background .15s ease-out;
+}
+
+.service-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-surface2);
+}
+
+/* Квадрат с иконкой 48 × 48 */
+.service-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 24px;
+  background: var(--bg-surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: background .15s ease-out;
+}
+
+.service-card:hover .service-card__icon {
+  background: var(--bg-ink);
+}
+
+/* Сама иконка */
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--text-primary);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Номер в правом верхнем углу */
+.service-card__num {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-secondary);
+  opacity: 0.5;
+}
+
+.service-card .h3-small {
+  margin-bottom: 10px;
+}
+
+.service-card__text {
+  color: var(--text-secondary);
+}
