@@ -517,7 +517,7 @@
             <span class="metric__label">дней турнира</span>
           </div>
         </div>
-        <a href="#final-cta" class="text-link">Читать кейс →</a>
+        <a href="#" class="text-link" data-open-modal="error-modal">Читать кейс →</a>
       </article>
 
     </div>
@@ -589,9 +589,101 @@
     </div>
   </div>
 </section>
-    <section id="final-cta"></section>
-  </main>
+    <section id="final-cta" class="section">
+  <div class="container">
+    <div class="cta">
 
+      <!-- ЛЕВАЯ КОЛОНКА -->
+      <div class="cta__left">
+        <h2 class="h2-small">Расскажите о турнире. Вернёмся с планом и сметой.</h2>
+
+        <ul class="cta__list">
+          <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ответ в течение рабочего дня</li>
+          <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Смета бесплатно</li>
+          <li><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Без обязательств</li>
+        </ul>
+
+        <div class="cta__tg">
+          <p class="cta__tg-text">Или напишите сразу в Telegram</p>
+          <a href="https://t.me/ВАШ_НИК" class="btn btn--secondary btn--l" target="_blank" rel="noopener">Написать в Telegram</a>
+        </div>
+      </div>
+
+      <!-- ПРАВАЯ КОЛОНКА: ФОРМА -->
+      <form class="cta-form" id="lead-form" novalidate>
+
+        <div class="field">
+          <label class="field__label" for="name">Имя</label>
+          <input class="field__input" type="text" id="name" name="name" placeholder="Как к вам обращаться" autocomplete="name">
+        </div>
+
+        <div class="field" id="field-contact">
+          <label class="field__label" for="contact">Контакт</label>
+          <input class="field__input" type="text" id="contact" name="contact" placeholder="Telegram или e-mail" autocomplete="off" aria-describedby="contact-error">
+          <p class="field__error" id="contact-error">Укажите, как с вами связаться</p>
+        </div>
+
+        <div class="field" role="radiogroup" aria-labelledby="game-label">
+          <span class="field__label" id="game-label">Игра</span>
+          <div class="game-select">
+            <label class="game-option">
+              <input type="radio" name="game" value="lol" checked>
+              <span>League of Legends</span>
+            </label>
+            <label class="game-option">
+              <input type="radio" name="game" value="valorant">
+              <span>Valorant</span>
+            </label>
+            <label class="game-option">
+              <input type="radio" name="game" value="other">
+              <span>Другая</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="about">О турнире</label>
+          <textarea class="field__input field__input--area" id="about" name="about" placeholder="Коротко о турнире: даты, число команд, бюджет"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--l cta-form__submit">Получить расчёт</button>
+        <p class="microtext">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+
+      </form>
+    </div>
+  </div>
+</section>
+  </main>
+<!-- Окно: заявка отправлена -->
+<dialog class="modal" id="success-modal" aria-labelledby="success-title">
+  <div class="modal__box">
+    <h3 class="modal__title" id="success-title">Заявка отправлена</h3>
+    <p class="modal__text">Ответим в течение рабочего дня и пришлём план и смету в Telegram или на e-mail.</p>
+    <div class="modal__icon modal__icon--success">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="m9 12 2 2 4-4"/>
+      </svg>
+    </div>
+    <button type="button" class="btn btn--secondary btn--l" data-close-modal>Закрыть</button>
+  </div>
+</dialog>
+
+<!-- Окно: ошибка -->
+<dialog class="modal" id="error-modal" aria-labelledby="error-title">
+  <div class="modal__box">
+    <h3 class="modal__title" id="error-title">Ошибка</h3>
+    <p class="modal__text">Попробуйте перезагрузить страницу</p>
+    <div class="modal__icon modal__icon--error">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="m15 9-6 6"/>
+        <path d="m9 9 6 6"/>
+      </svg>
+    </div>
+    <button type="button" class="btn btn--secondary btn--l" data-close-modal>Закрыть</button>
+  </div>
+</dialog>
   <script src="js/main.js"></script>
 </body>
 </html>

@@ -984,3 +984,213 @@ img { max-width: 100%; display: block; }
 .faq-item[open]::details-content {
   height: auto;
 }
+/* ========== 31. ФИНАЛЬНЫЙ CTA: БЛОК ========== */
+.cta {
+  display: flex;
+  align-items: flex-start;
+  gap: 80px;
+  padding: 64px;
+  background: var(--bg-surface1);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.cta__left {
+  flex: 0 0 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Три пункта с зелёными галочками */
+.cta__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cta__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 24px;
+}
+.cta__list .check {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  stroke: var(--success);
+}
+
+/* Блок Telegram */
+.cta__tg {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+.cta__tg-text { color: var(--text-secondary); }
+
+/* ========== 32. ФОРМА ========== */
+.cta-form {
+  flex: 0 0 512px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.field__label {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.field__input {
+  width: 100%;
+  height: 56px;
+  padding: 16px;
+  background: var(--bg-ink);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+  transition: border-color .15s ease-out;
+}
+.field__input::placeholder { color: var(--text-secondary); }
+.field__input:focus {
+  outline: none;
+  border-color: var(--text-primary);
+}
+
+/* Многострочное поле */
+.field__input--area {
+  height: 112px;
+  resize: vertical;
+}
+
+/* Состояние «ошибка» */
+.field__error {
+  display: none;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--error);
+}
+.field--error .field__input { border-color: var(--error); }
+.field--error .field__error { display: block; }
+
+/* ========== 33. ВЫБОР ИГРЫ ========== */
+.game-select {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);    /* 3 × ≈165 */
+  gap: 8px;
+}
+
+.game-option {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+.game-option input {                         /* прячем кружок, но оставляем рабочим */
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.game-option span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: border-color .15s ease-out, color .15s ease-out, background .15s ease-out;
+}
+.game-option:hover span { border-color: var(--text-secondary); }
+.game-option input:checked + span {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(226, 59, 78, 0.1);        /* красный 10% */
+}
+.game-option input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ========== 34. КНОПКА ФОРМЫ ========== */
+.cta-form__submit { width: 100%; }
+/* ========== 35. МОДАЛЬНЫЕ ОКНА ========== */
+.modal {
+  width: 480px;
+  max-width: calc(100% - 48px);
+  margin: auto;                              /* по центру экрана */
+  padding: 0;
+  background: var(--bg-surface1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+}
+.modal::backdrop { background: rgba(0, 0, 0, 0.6); }   /* затемнение 60% */
+
+.modal__box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;                   /* кнопка по ширине текста */
+  gap: 16px;
+  padding: 40px;
+}
+
+.modal__title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 34px;
+  text-transform: uppercase;
+}
+
+.modal__text {
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+/* Круглая иконка 48 × 48 */
+.modal__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+.modal__icon--success {
+  background: rgba(61, 220, 151, 0.12);      /* зелёный 12% */
+}
+.modal__icon--success .icon { stroke: var(--success); }
+
+.modal__icon--error {
+  background: rgba(226, 59, 78, 0.12);       /* красный 12% */
+}
+.modal__icon--error .icon { stroke: var(--accent); }
+
+/* Плавное появление за 200 мс */
+.modal[open],
+.modal[open]::backdrop {
+  animation: modal-fade .2s ease-out;
+}
+@keyframes modal-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
