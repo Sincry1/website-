@@ -52,13 +52,13 @@ body {
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }
 
-/* ========== 3. КОНТЕЙНЕР ========== */
+/* 0 3. КОНТЕЙНЕР 0 */
 .container {
   width: min(1200px, 100% - 48px);
   margin-inline: auto;
 }
 
-/* ========== 4. КНОПКИ ========== */
+/* 0 4. КНОПКИ 0 */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -81,7 +81,7 @@ img { max-width: 100%; display: block; }
 .btn--m { height: 40px; padding: 0 20px; font-size: 14px; line-height: 20px; }
 .btn--l { height: 56px; padding: 0 32px; font-size: 16px; line-height: 24px; }
 
-/* ========== 5. HEADER ========== */
+/* 0 5. HEADER 0 */
 .header {
   position: fixed;
   top: 0; left: 0; right: 0;
@@ -122,7 +122,7 @@ img { max-width: 100%; display: block; }
 .nav__link--active {
   color: var(--accent);
 }
-/* ========== 6. ОБЩИЕ ТЕКСТОВЫЕ КЛАССЫ ========== */
+/* 0 6. ОБЩИЕ ТЕКСТОВЫЕ КЛАССЫ 0 */
 .caption {
   font-size: 13px;
   line-height: 18px;
@@ -146,7 +146,7 @@ img { max-width: 100%; display: block; }
   color: var(--text-secondary);
 }
 
-/* ========== 7. EYEBROW ========== */
+/* 0 7. EYEBROW 0 */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -170,7 +170,7 @@ img { max-width: 100%; display: block; }
   color: var(--text-secondary);
 }
 
-/* ========== 8. HERO: ФОН ========== */
+/* 0 8. HERO: ФОН 0 */
 .hero {
   position: relative;
   min-height: 763px;
@@ -202,7 +202,7 @@ img { max-width: 100%; display: block; }
   pointer-events: none;
 }
 
-/* ========== 9. HERO: СОДЕРЖИМОЕ ========== */
+/* 0 9. HERO: СОДЕРЖИМОЕ 0 */
 .hero__inner {
   position: relative;
   z-index: 1;                  /* выше фона и затемнения */
@@ -240,7 +240,7 @@ img { max-width: 100%; display: block; }
 .hero__cta { display: flex; flex-direction: column; gap: 16px; }
 .hero__buttons { display: flex; gap: 16px; }
 
-/* ========== 10. HERO: ПРАВАЯ ЧАСТЬ ========== */
+/* 0 10. HERO: ПРАВАЯ ЧАСТЬ 0 */
 .hero__visual {
   position: relative;
   width: 588px;
@@ -350,7 +350,7 @@ img { max-width: 100%; display: block; }
   font-size: 48px;
   line-height: 56px;
 }
-/* ========== 11. ОБЩИЕ КЛАССЫ СЕКЦИЙ ========== */
+/* 0 11. ОБЩИЕ КЛАССЫ СЕКЦИЙ 0 */
 .section {
   padding: 120px 0;
 }
@@ -379,7 +379,7 @@ img { max-width: 100%; display: block; }
   color: var(--text-secondary);
 }
 
-/* ========== 12. ЗАГОЛОВКИ ========== */
+/* 0 12. ЗАГОЛОВКИ 0 */
 .h2 {
   font-family: var(--font-heading);
   font-weight: 600;
@@ -402,7 +402,7 @@ img { max-width: 100%; display: block; }
   line-height: 30px;
 }
 
-/* ========== 13. ТЕГИ ========== */
+/* 0 13. ТЕГИ 0 */
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -419,7 +419,7 @@ img { max-width: 100%; display: block; }
   color: var(--text-secondary);
 }
 
-/* ========== 14. ИГРЫ: РЯД КАРТОЧЕК ========== */
+/* 0 14. ИГРЫ: РЯД КАРТОЧЕК 0 */
 .games {
   display: grid;
   grid-template-columns: 1fr 1fr 180px;   /* 486 + 486 + 180 */
@@ -493,7 +493,7 @@ img { max-width: 100%; display: block; }
 }
 .game-card__link:hover { color: var(--accent); }
 
-/* ========== 15. КАРТОЧКА «ДРУГИЕ ИГРЫ» ========== */
+/* 0 15. КАРТОЧКА «ДРУГИЕ ИГРЫ» 0 */
 .game-card--other {
   padding: 32px 24px 28px;
 }
@@ -516,12 +516,12 @@ img { max-width: 100%; display: block; }
   font-size: 15px;
   font-weight: 500;
 }
-/* ========== 16. МОДИФИКАТОР ФОНА СЕКЦИИ ========== */
+/* 0 16. МОДИФИКАТОР ФОНА СЕКЦИИ 0 */
 .section--surface {
   background: var(--bg-surface1);
 }
 
-/* ========== 17. УСЛУГИ ========== */
+/* 0 17. УСЛУГИ 0 */
 .services {
   display: grid;
   grid-template-columns: repeat(3, 1fr);   /* 3 × 384 */
@@ -592,12 +592,12 @@ img { max-width: 100%; display: block; }
 .service-card__text {
   color: var(--text-secondary);
 }
-/* ========== 18. МОДИФИКАТОР ШИРОКОГО ЗАГОЛОВКА ========== */
+/* 0 18. МОДИФИКАТОР ШИРОКОГО ЗАГОЛОВКА 0 */
 .section__head--wide {
   max-width: 1000px;
 }
 
-/* ========== 19. КАК ЭТО РАБОТАЕТ ========== */
+/* 0 19. КАК ЭТО РАБОТАЕТ 0 */
 .steps {
   display: grid;
   grid-template-columns: repeat(4, 1fr);    /* 4 × 282 */
@@ -653,14 +653,14 @@ img { max-width: 100%; display: block; }
 .process__action {
   margin-top: 48px;
 }
-/* ========== 20. СВЕТЛАЯ СЕКЦИЯ ========== */
+/* 0 20. СВЕТЛАЯ СЕКЦИЯ 0 */
 .section--light {
   background: var(--light-bg);
 }
 .section--light .section__eyebrow { color: var(--accent-pressed); }
 .section--light .h2 { color: var(--bg-ink); }
 
-/* ========== 21. КНОПКА С ТЁМНОЙ РАМКОЙ ========== */
+/* 0 21. КНОПКА С ТЁМНОЙ РАМКОЙ 0 */
 .btn--outline-dark {
   background: transparent;
   border-color: var(--bg-ink);
@@ -675,14 +675,14 @@ img { max-width: 100%; display: block; }
   border-color: var(--accent-pressed);
 }
 
-/* ========== 22. ПАКЕТЫ: РЯД ========== */
+/* 0 22. ПАКЕТЫ: РЯД 0 */
 .pricing {
   display: grid;
   grid-template-columns: repeat(3, 1fr);   /* 3 × 384 */
   gap: 24px;
 }
 
-/* ========== 23. КАРТОЧКА ПАКЕТА (светлая по умолчанию) ========== */
+/* 0 23. КАРТОЧКА ПАКЕТА (светлая по умолчанию) 0 */
 .pricing-card {
   display: flex;
   flex-direction: column;
@@ -790,7 +790,7 @@ img { max-width: 100%; display: block; }
   width: 100%;
 }
 
-/* ========== 24. ТЁМНАЯ КАРТОЧКА PRO ========== */
+/* 0 24. ТЁМНАЯ КАРТОЧКА PRO 0 */
 .pricing-card--pro {
   background: var(--bg-ink);
   border-color: var(--bg-ink);
@@ -801,7 +801,7 @@ img { max-width: 100%; display: block; }
 .pricing-card--pro .pricing-card__note { color: var(--text-secondary); }
 .pricing-card--pro .pricing-card__line { background: var(--border); }
 .pricing-card--pro .check { stroke: var(--success); }
-/* ========== 25. ТЕКСТОВАЯ ССЫЛКА ========== */
+/* 0 25. ТЕКСТОВАЯ ССЫЛКА 0 */
 .text-link {
   font-size: 15px;
   line-height: 20px;
@@ -811,7 +811,7 @@ img { max-width: 100%; display: block; }
 }
 .text-link:hover { color: var(--accent); }
 
-/* ========== 26. КЕЙСЫ: СТРОКА ЗАГОЛОВКА ========== */
+/* 0 26. КЕЙСЫ: СТРОКА ЗАГОЛОВКА 0 */
 .cases__head {
   display: flex;
   align-items: flex-end;                    /* ссылка по нижнему краю заголовка */
@@ -825,7 +825,7 @@ img { max-width: 100%; display: block; }
   padding-bottom: 8px;                      /* выровнять по базовой линии H2 */
 }
 
-/* ========== 27. КЕЙСЫ: РЯД КАРТОЧЕК ========== */
+/* 0 27. КЕЙСЫ: РЯД КАРТОЧЕК 0 */
 .cases {
   display: grid;
   grid-template-columns: repeat(3, 1fr);    /* 3 × 384 */
@@ -898,7 +898,7 @@ img { max-width: 100%; display: block; }
 .case-card .text-link {
   margin-top: auto;
 }
-/* ========== 28. ЗАГОЛОВОК H2 SMALL ========== */
+/* 0 28. ЗАГОЛОВОК H2 SMALL 0 */
 .h2-small {
   font-family: var(--font-heading);
   font-weight: 600;
@@ -907,7 +907,7 @@ img { max-width: 100%; display: block; }
   text-transform: uppercase;
 }
 
-/* ========== 29. FAQ: РАСКЛАДКА ========== */
+/* 0 29. FAQ: РАСКЛАДКА 0 */
 .faq {
   display: flex;
   align-items: flex-start;                  /* выравнивание колонок по верху */
@@ -932,7 +932,7 @@ img { max-width: 100%; display: block; }
   width: 690px;
 }
 
-/* ========== 30. ЭЛЕМЕНТ АККОРДЕОНА ========== */
+/* 0 30. ЭЛЕМЕНТ АККОРДЕОНА 0 */
 .faq-item {
   border-bottom: 1px solid var(--border);
 }
@@ -984,7 +984,7 @@ img { max-width: 100%; display: block; }
 .faq-item[open]::details-content {
   height: auto;
 }
-/* ========== 31. ФИНАЛЬНЫЙ CTA: БЛОК ========== */
+/* 0 31. ФИНАЛЬНЫЙ CTA: БЛОК 0 */
 .cta {
   display: flex;
   align-items: flex-start;
@@ -1032,7 +1032,7 @@ img { max-width: 100%; display: block; }
 }
 .cta__tg-text { color: var(--text-secondary); }
 
-/* ========== 32. ФОРМА ========== */
+/* 0 32. ФОРМА 0 */
 .cta-form {
   flex: 0 0 512px;
   display: flex;
@@ -1087,7 +1087,7 @@ img { max-width: 100%; display: block; }
 .field--error .field__input { border-color: var(--error); }
 .field--error .field__error { display: block; }
 
-/* ========== 33. ВЫБОР ИГРЫ ========== */
+/* 0 33. ВЫБОР ИГРЫ 0 */
 .game-select {
   display: grid;
   grid-template-columns: repeat(3, 1fr);    /* 3 × ≈165 */
@@ -1128,9 +1128,9 @@ img { max-width: 100%; display: block; }
   outline-offset: 2px;
 }
 
-/* ========== 34. КНОПКА ФОРМЫ ========== */
+/* 0 34. КНОПКА ФОРМЫ 0 */
 .cta-form__submit { width: 100%; }
-/* ========== 35. МОДАЛЬНЫЕ ОКНА ========== */
+/* 0 35. МОДАЛЬНЫЕ ОКНА 0 */
 .modal {
   width: 480px;
   max-width: calc(100% - 48px);
@@ -1194,7 +1194,7 @@ img { max-width: 100%; display: block; }
   from { opacity: 0; }
   to   { opacity: 1; }
 }
-/* ========== 36. FOOTER ========== */
+/* 0 36. FOOTER 0 */
 .footer {
   background: var(--bg-ink);
   border-top: 1px solid var(--border);
@@ -1299,7 +1299,7 @@ img { max-width: 100%; display: block; }
 }
 .footer__legal a { transition: color .15s ease-out; }
 .footer__legal a:hover { color: var(--accent); }
-/* ========== 37. СТРАНИЦА КЕЙСА: HERO ========== */
+/* 0 37. СТРАНИЦА КЕЙСА: HERO 0 */
 .case-hero {
   display: flex;
   align-items: center;
@@ -1378,7 +1378,7 @@ img { max-width: 100%; display: block; }
   object-fit: contain;
 }
 
-/* ========== 38. СТРАНИЦА КЕЙСА: ГАЛЕРЕИ ========== */
+/* 0 38. СТРАНИЦА КЕЙСА: ГАЛЕРЕИ 0 */
 .gallery {
   display: flex;
   flex-direction: column;
@@ -1408,14 +1408,14 @@ img { max-width: 100%; display: block; }
 }
 .photo--big   { width: 792px; height: 456px; }
 .photo--small { width: 384px; height: 216px; }
-/* ========== 39. БАЗА МОБИЛЬНОГО МЕНЮ (на десктопе скрыто) ========== */
+/* 0 39. БАЗА МОБИЛЬНОГО МЕНЮ (на десктопе скрыто) 0 */
 .burger { display: none; }
 .nav__cta { display: none; }
 
-/* ========== 40. МОБИЛЬНАЯ ВЕРСИЯ (экраны до 767 px) ========== */
+/* 0 40. МОБИЛЬНАЯ ВЕРСИЯ (экраны до 767 px) 0 */
 @media (max-width: 767px) {
 
-  /* ---------- Общие правила ---------- */
+  /* - Общие правила - */
   .container,
   .header__inner,
   .hero__inner { width: calc(100% - 40px); }      /* поля по 20px */
@@ -1426,7 +1426,7 @@ img { max-width: 100%; display: block; }
   .h2, .h2-small { font-size: 28px; line-height: 32px; }
   .hero__title { font-size: 40px; line-height: 44px; }
 
-  /* ---------- Шапка и бургер ---------- */
+  /* - Шапка и бургер - */
   .header__cta { display: none; }
 
   .burger {
@@ -1477,7 +1477,7 @@ img { max-width: 100%; display: block; }
     margin-top: 24px;
   }
 
-  /* ---------- Hero ---------- */
+  /* - Hero - */
   .hero {
     display: block;
     min-height: 0;
@@ -1500,7 +1500,7 @@ img { max-width: 100%; display: block; }
   /* Сетка плей-офф уменьшается целиком: 588 px → 350 px */
   .hero__visual { zoom: 0.595; }
 
-  /* ---------- Игры ---------- */
+  /* - Игры - */
   .games { grid-template-columns: 1fr; }
   .game-card { height: auto; }
   .game-badge { left: 24px; }
@@ -1508,25 +1508,25 @@ img { max-width: 100%; display: block; }
   .game-card__link { margin-top: 24px; }
   .game-card--other { padding: 24px; }
 
-  /* ---------- Услуги ---------- */
+  /* - Услуги - */
   .services { grid-template-columns: 1fr; }
   .service-card { height: auto; padding: 24px; }
   .service-card__num { top: 24px; right: 24px; }
 
-  /* ---------- Как это работает ---------- */
+  /* - Как это работает - */
   .steps { grid-template-columns: 1fr; }
   .step-card { height: auto; }
   .step-card__tag { margin-top: 20px; }
   .process__action { margin-top: 32px; }
   .process__action .btn { width: 100%; }
 
-  /* ---------- Пакеты ---------- */
+  /* - Пакеты - */
   .pricing { grid-template-columns: 1fr; }
   .pricing-card { height: auto; padding: 24px; }
   .pricing-card__desc { min-height: 0; margin-bottom: 24px; }
   .pricing-card .btn { margin-top: 32px; }
 
-  /* ---------- Кейсы ---------- */
+  /* - Кейсы - */
   .cases__head {
     flex-direction: column;
     align-items: flex-start;
@@ -1540,7 +1540,7 @@ img { max-width: 100%; display: block; }
   .case-card__metrics { grid-template-columns: 1fr 1fr; }
   .case-card .text-link { margin-top: 20px; }
 
-  /* ---------- FAQ ---------- */
+  /* - FAQ - */
   .faq {
     flex-direction: column;
     align-items: stretch;
@@ -1551,7 +1551,7 @@ img { max-width: 100%; display: block; }
   .faq__left .btn { width: 100%; }
   .faq-item__answer { max-width: none; }
 
-  /* ---------- Финальный CTA ---------- */
+  /* - Финальный CTA - */
   .cta {
     flex-direction: column;
     gap: 40px;
@@ -1565,10 +1565,10 @@ img { max-width: 100%; display: block; }
   .cta__tg .btn { width: 100%; }
   .game-select { grid-template-columns: 1fr; }       /* три варианта друг под другом */
 
-  /* ---------- Окна ---------- */
+  /* - Окна - */
   .modal__box { padding: 24px; }
 
-  /* ---------- Footer ---------- */
+  /* - Footer - */
   .footer { padding: 48px 0 32px; }
   .footer__inner { gap: 40px; }
   .footer__top {
@@ -1584,7 +1584,7 @@ img { max-width: 100%; display: block; }
   }
   .footer__legal { flex-wrap: wrap; gap: 8px 24px; }
 
-  /* ---------- Страницы кейсов ---------- */
+  /* - Страницы кейсов - */
   .case-hero {
     min-height: 0;
     padding: 48px 0 64px;
@@ -1623,7 +1623,7 @@ img { max-width: 100%; display: block; }
   }
 }
 
-/* ========== 41. ЕЩЁ УЖЕ: экраны до 379 px (360 и т.п.) ========== */
+/*41. ЕЩЁ УЖЕ: экраны до 379 px (360 и т.п.) */
 @media (max-width: 379px) {
   .hero__visual { zoom: 0.54; }
 }
